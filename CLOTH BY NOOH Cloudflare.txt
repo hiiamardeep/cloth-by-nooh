@@ -1,0 +1,24 @@
+                    CLOTH BY NOOH
+                         │
+                         ▼
+                 Cloudflare Pages
+                         │
+                    api.js
+                         │
+             ┌───────────┴───────────┐
+             ▼                       ▼
+            GET                     POST
+             │                       │
+             ▼                       ▼
+      Public CMS data          Appointment
+             │                       │
+             └───────────┬───────────┘
+                         ▼
+                Google Apps Script
+                         │
+             ┌───────────┴───────────┐
+             ▼                       ▼
+       Public Sheets               Orders
+      Business/Services          PRIVATE
+      Collection/Offers
+      Hero

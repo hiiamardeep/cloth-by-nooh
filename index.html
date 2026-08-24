@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title id="pageTitle"></title>
+
+    <meta id="pageDescription" name="description" content="">
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+<!-- CMS-driven HTML: editable website content is loaded from Google Sheets. -->
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header id="siteHeader">
+
+    <div class="header-inner">
+
+
+        <a
+            href="#"
+            class="logo"
+            aria-label="Nooh Clothing home"
+        >
+
+            <span class="logo-name" id="siteLogoName">NOOH</span>
+
+            <span class="logo-sub" id="siteLogoSub">CLOTHING</span>
+
+        </a>
+
+
+        <nav class="desktop-nav">
+
+            <a href="#services">
+                Services
+            </a>
+
+            <a href="#collection">
+                Collection
+            </a>
+
+            <a href="#about">
+                About
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <a
+            href="#appointment"
+            class="header-appointment"
+        >
+            Book a fitting
+            <span>↗</span>
+        </a>
+
+
+        <button
+            id="menuButton"
+            class="menu-button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+        >
+
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </div>
+
+
+    <nav
+        id="mobileMenu"
+        class="mobile-menu"
+    >
+
+        <a href="#services">
+            Services
+        </a>
+
+        <a href="#collection">
+            Collection
+        </a>
+
+        <a href="#about">
+            About
+        </a>
+
+        <a href="#contact">
+            Contact
+        </a>
+
+        <a href="#appointment">
+            Book a fitting
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<main>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero">
+
+
+    <div class="hero-image"></div>
+
+    <div class="hero-overlay"></div>
+
+
+    <div class="hero-inner">
+
+
+        <div class="hero-topline">
+
+            <span id="heroEyebrow"></span><span id="heroMeta"></span>
+
+        </div>
+
+
+        <div class="hero-main">
+
+
+            <p class="hero-small" id="heroSmall"></p>
+
+
+            <h1 id="heroTitle"></h1>
+
+
+            <div class="hero-description">
+
+                <p id="heroDescription"></p>
+
+
+                <a
+                    id="heroButton"
+                    href="#appointment"
+                    class="editorial-button light-button"
+                >
+
+                    <span id="heroButtonText">Book a fitting</span>
+
+                    <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-bottom">
+
+            <span id="businessLocation"></span><span id="heroScrollText"></span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<section class="intro">
+
+    <div class="page">
+
+
+        <div class="intro-label"><span>01</span><span id="introLabel"></span></div>
+
+
+        <div class="intro-grid">
+
+
+            <h2 id="introTitle"></h2>
+
+
+            <div class="intro-text">
+
+                <p class="lead" id="introLead"></p>
+
+
+                <p id="introText"></p>
+
+
+                <p id="introText2"></p>
+
+
+                <a
+                    href="#services"
+                    class="editorial-link"
+                >
+
+                    <span id="introLinkText">Explore our services</span>
+
+                    <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SERVICES
+===================================================== -->
+
+<section
+    id="services"
+    class="services"
+>
+
+    <div class="page">
+
+
+        <div class="section-header"><div><div class="section-number">02</div><h2 id="servicesTitle"></h2></div><p id="servicesDescription"></p></div>
+
+
+        <div
+            id="serviceGrid"
+            class="service-list"
+        >
+
+            <p class="loading">
+                Loading services...
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     COLLECTION
+===================================================== -->
+
+<section
+    id="collection"
+    class="collection"
+>
+
+    <div class="page">
+
+
+        <div class="section-header"><div><div class="section-number">03</div><h2 id="collectionTitle"></h2></div><p id="collectionDescription"></p></div>
+
+
+        <div
+            id="collectionGrid"
+            class="collection-grid"
+        >
+
+            <p class="loading">
+                Loading collection...
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT
+===================================================== -->
+
+<section
+    id="about"
+    class="about"
+>
+
+    <div class="page">
+
+
+        <div class="about-grid">
+
+
+            <div>
+
+                <div class="section-number light-number">04</div><h2 id="aboutTitle"></h2>
+
+            </div>
+
+
+            <div class="about-content">
+
+
+                <p class="about-lead" id="aboutLead"></p>
+
+
+                <p id="aboutText"></p>
+
+
+                <p id="aboutText2"></p>
+
+
+                <div class="values">
+
+
+                    <div>
+
+                        <strong>
+                            01
+                        </strong>
+
+                        <span id="value1"></span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            02
+                        </strong>
+
+                        <span id="value2"></span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            03
+                        </strong>
+
+                        <span id="value3"></span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            04
+                        </strong>
+
+                        <span id="value4"></span>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     APPOINTMENT
+===================================================== -->
+
+<section id="appointment" class="appointment">
+
+    <div class="page">
+
+        <div class="appointment-grid">
+
+            <div class="appointment-copy">
+
+                <div class="section-number copper">
+                    05
+                </div>
+
+                <h2 id="appointmentTitle"></h2>
+
+                <p id="appointmentDescription"></p>
+
+                <div class="appointment-note">
+                    <span id="appointmentNoteLabel"></span><p id="appointmentNote"></p>
+                </div>
+
+            </div>
+
+
+            <form
+                id="appointmentForm"
+                class="appointment-form"
+            >
+
+                <!-- CUSTOMER -->
+
+                <div class="form-block">
+
+                    <div class="form-heading">
+
+                        <span>01</span>
+
+                        <h3>
+                            Your details
+                        </h3>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <label>
+
+                            <span>FULL NAME</span>
+
+                            <input
+                                name="name"
+                                type="text"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required
+                            >
+
+                        </label>
+
+
+                        <label>
+
+                            <span>PHONE NUMBER</span>
+
+                            <input
+                                name="phone"
+                                type="tel"
+                                placeholder="+91 XXXXX XXXXX"
+                                autocomplete="tel"
+                                required
+                            >
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- APPOINTMENT -->
+
+                <div class="form-block">
+
+                    <div class="form-heading">
+
+                        <span>02</span>
+
+                        <h3>
+                            Your fitting
+                        </h3>
+
+                    </div>
+
+
+                    <label>
+
+                        <span id="serviceFieldLabel"></span>
+
+                        <select
+                            id="serviceSelect"
+                            name="service"
+                            required
+                        >
+
+                            <option value="">Select a service</option>
+
+                        </select>
+
+                    </label>
+
+
+                    <div class="form-grid">
+
+                        <label>
+
+                            <span>PREFERRED DATE</span>
+
+                            <input
+                                name="date"
+                                type="date"
+                            >
+
+                        </label>
+
+
+                        <label>
+
+                            <span>PREFERRED TIME</span>
+
+                            <select id="timeSelect" name="time"></select>
+
+                        </label>
+
+                    </div>
+
+
+                    <label>
+
+                        <span id="notesLabel"></span>
+
+                        <textarea
+                            name="notes"
+                            rows="4"
+                            placeholder="Garment, fabric, measurements or alteration..."
+                        ></textarea>
+
+                    </label>
+
+                </div>
+
+
+                <button
+                    class="submit-button"
+                    type="submit"
+                >
+
+                    <span id="submitButtonText"></span>
+
+                    <strong>↗</strong>
+
+                </button>
+
+
+                <p
+                    id="formMessage"
+                    class="form-message"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section
+    id="contact"
+    class="contact"
+>
+
+    <div class="page">
+
+        <div class="contact-grid">
+
+            <div class="contact-intro">
+
+                <div class="section-number">06</div>
+
+                <h2 id="contactTitle">Visit the studio.</h2>
+
+                <p class="contact-lead" id="contactLead">
+                    Reach out for fittings, alterations, or a custom piece.
+                </p>
+
+            </div>
+
+
+            <div class="contact-details">
+
+
+                <!-- ADDRESS -->
+
+                <div class="contact-item">
+
+                    <span id="addressLabel">Address</span>
+
+                    <p id="address">Kochi</p>
+
+                </div>
+
+
+                <!-- PHONE -->
+
+                <div class="contact-item">
+
+                    <span id="phoneLabel">Phone</span>
+
+                    <p id="phone"></p>
+
+                </div>
+
+
+                <!-- HOURS -->
+
+                <div class="contact-item">
+
+                    <span id="hoursLabel">Hours</span>
+
+                    <p id="hours"></p>
+
+                </div>
+
+
+                <!-- WHATSAPP -->
+
+                <a
+                    id="whatsapp"
+                    href="#"
+                    class="whatsapp"
+                    target="_blank"
+                    rel="noopener"
+                >
+
+                    <span id="whatsappText">Message on WhatsApp</span>
+
+                    <span aria-hidden="true">↗</span>
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="page">
+
+
+        <div class="footer-top">
+
+
+            <a
+                href="#"
+                class="logo"
+            >
+
+                <span class="logo-name" id="footerLogoName">NOOH</span>
+
+                <span class="logo-sub" id="footerLogoSub">CLOTHING</span>
+
+            </a>
+
+
+            <p id="footerTagline"></p>
+
+
+            <a href="#">
+                Back to top ↑
+            </a>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span id="footerCopyright"></span>
+
+            <span id="footerNote"></span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+
+</html>
